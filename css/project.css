@@ -1,0 +1,1075 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    display: block !important; 
+    font-family: 'Poppins', sans-serif;
+    background: #f8fafc;
+    color: #334155;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+section {
+    padding: 80px 0;
+    width: 100%;
+    clear: both;
+}
+
+/* HERO SECTION*/
+
+.project-hero {
+    padding: 60px 0 100px 0;
+    background: linear-gradient(135deg, #e8f5e9 0%, #ffffff 100%);
+}
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr; 
+    gap: 40px;
+    align-items: center;
+}
+
+.project-category {
+    display: inline-block;
+    background: #e8f5e9;
+    color: #2E7D32;
+    padding: 6px 16px;
+    border-radius: 50px;
+    margin-bottom: 16px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.hero-left h1 {
+    font-size: 44px;
+    color: #0f172a;
+    margin-bottom: 16px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.hero-left p {
+    line-height: 1.7;
+    color: #64748b;
+    margin-bottom: 30px;
+    font-size: 15px;
+}
+
+.tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tech-stack span {
+    background: #ffffff;
+    color: #2E7D32;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    border: 1px solid #e2e8f0;
+}
+
+
+.hero-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.hero-image-card {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+
+.hero-right img {
+    width: 100% !important;
+    max-width: 520px;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    transition: transform .5s ease;
+    object-fit: contain;
+    border: 1px solid #e2e8f0;
+}
+
+.hero-right img:hover {
+    transform: translateY(-8px);
+}
+
+/* PROJECT INFO (CARD OVERLAP) */
+
+.project-info {
+    padding: 0;
+    margin-top: -50px;
+    position: relative;
+    z-index: 10;
+}
+
+.info-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 30px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.info-card div {
+    text-align: center;
+}
+
+.info-card h4 {
+    color: #2E7D32;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.info-card p {
+    color: #1e293b;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* ABOUT PROJECT */
+
+.about-project {
+    background: #f8fafc;
+}
+
+.section-title {
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.section-title span {
+    color: #2E7D32;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.section-title h2 {
+    font-size: 28px;
+    color: #1e293b;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+.about-text {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    line-height: 1.8;
+    color: #64748b;
+    font-size: 16px;
+}
+
+/* TOOLS & TECHNOLOGY*/
+
+.technology-section {
+    background: #ffffff;
+}
+
+.technology-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.tech-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 30px 24px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.02);
+    border: 1px solid #f1f5f9;
+    transition: all .3s ease;
+}
+
+.tech-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.06);
+}
+
+.tech-card i {
+    font-size: 40px;
+    color: #2E7D32;
+    display: block;
+    margin-bottom: 16px;
+}
+
+.tech-card h3 {
+    font-size: 18px;
+    color: #1e293b;
+    font-weight: 600;
+}
+
+/* FEATURE SECTION */
+
+.feature-section {
+    background: #f8fafc;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.feature-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 35px 24px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+    transition: all .35s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.feature-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    background: #e8f5e9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px auto;
+}
+
+.feature-icon i {
+    font-size: 24px;
+    color: #2E7D32;
+}
+
+.feature-card h3 {
+    color: #1e293b;
+    font-size: 18px;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.feature-card p {
+    font-size: 14px;
+    color: #64748b;
+    line-height: 1.6;
+}
+
+/* FOOTER*/
+
+footer {
+    padding: 40px 0 20px 0;
+    text-align: center;
+    color: #94a3b8;
+    font-size: 13px;
+    background: #f8fafc;
+    border-top: 1px solid #e2e8f0;
+}
+
+/*  MEDIA QUERIES (RESPONSIVITAS SCREEN)*/
+
+@media (max-width: 992px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 40px;
+    }
+    .hero-right {
+        order: -1;
+    }
+    .info-card {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    .technology-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-left h1 {
+        font-size: 32px;
+    }
+    .info-card {
+        grid-template-columns: 1fr;
+    }
+    .technology-grid, .feature-grid {
+        grid-template-columns: 1fr;
+    }
+    section {
+        padding: 50px 0;
+    }
+}
+
+/* GALLERY PAGE STYLES */
+
+.gallery-section {
+    padding: 60px 0;
+    background-color: #f8fafc;
+}
+
+.gallery-item {
+    margin-bottom: 60px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+    border: 1px solid #e2e8f0;
+}
+
+.gallery-desc {
+    margin-bottom: 24px;
+    border-left: 4px solid #2E7D32;
+    padding-left: 15px;
+}
+
+.gallery-desc h3 {
+    font-size: 22px;
+    color: #0f172a;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.gallery-desc p {
+    font-size: 14px;
+    color: #64748b;
+    line-height: 1.6;
+}
+
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+
+.gallery-card {
+    background: #f8fafc;
+    border-radius: 12px;
+    padding: 16px;
+    border: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.gallery-card img {
+    width: 100% !important;
+    max-width: 100%; 
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border: 1px solid #cbd5e1;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.gallery-card h4 {
+    font-size: 14px;
+    color: #334155;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 4px;
+}
+
+
+@media (max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: 1fr; 
+        gap: 16px;
+    }
+    
+    .gallery-item {
+        padding: 20px;
+    }
+}
+/* CUSTOM DATASET DOWNLOAD BUTTON*/
+
+
+.dataset-btn {
+    margin: 25px 0 35px 0;
+    display: block;
+}
+
+.btn-download {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px; 
+    background: linear-gradient(135deg, #2E7D32 0%, #1B5E20 100%); 
+    color: #ffffff !important;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: 10px; 
+    box-shadow: 0 4px 15px rgba(46, 125, 50, 0.25); 
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
+.btn-download:hover {
+    background: linear-gradient(135deg, #388E3C 0%, #2E7D32 100%); 
+    transform: translateY(-3px); 
+    box-shadow: 0 8px 25px rgba(46, 125, 50, 0.4); 
+    color: #ffffff;
+}
+
+
+.btn-download:active {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(46, 125, 50, 0.2);
+}
+
+
+.btn-download i {
+    font-size: 16px;
+    transition: transform 0.3s ease;
+}
+
+.btn-download:hover i {
+    transform: translateY(2px); 
+}
+
+@media (max-width: 768px) {
+    .dataset-btn {
+        display: flex;
+        justify-content: center;
+        margin: 20px 0 30px 0;
+    }
+    .btn-download {
+        width: 100%;
+        max-width: 320px; 
+        justify-content: center;
+    }
+}
+
+ /* CINEMATIC FILM DETAILED LAYOUT (SPESIFIK FILM) */
+
+.film-category-tag {
+    color: #2E7D32; 
+    font-weight: 600; 
+    text-transform: uppercase; 
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    display: inline-block;
+}
+
+.film-main-title {
+    font-size: 36px; 
+    color: #0f172a; 
+    font-weight: 700; 
+    margin-top: 5px;
+}
+
+.film-showcase-section {
+    padding: 60px 0 90px 0;
+    background: #f8fafc;
+}
+
+
+.film-layout-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: 40px;
+    align-items: start;
+}
+
+
+.film-video-box {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+    border: 1px solid #e2e8f0;
+}
+
+
+.film-video-aspect {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #0b0f19;
+    box-shadow: inset 0 0 30px rgba(0,0,0,0.5);
+}
+
+.film-video-aspect video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    object-fit: contain;
+}
+
+.film-sidebar-details {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+    border: 1px solid #e2e8f0;
+    position: sticky;
+    top: 30px; 
+}
+
+.film-info-block {
+    margin-bottom: 25px;
+}
+
+.film-info-block h3 {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #2E7D32;
+    margin-bottom: 8px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.film-info-block p {
+    font-size: 14px;
+    color: #475569;
+    line-height: 1.7;
+}
+
+.film-software-group {
+    display: flex;
+    flex-direction: column; /* MEMAKSA ELEMEN TURUN KE BAWAH */
+    gap: 14px;              /* Jarak vertikal antar kartu software */
+    margin-top: 12px;
+    width: 100%;            /* Memastikan lebar penuh mengikuti kontainer */
+}
+
+/* Memastikan kartu software tidak memakan ruang berlebih dan rapi */
+.film-software-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 14px 16px;
+    background: #f8fafc;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+    width: 100%;            /* Menjaga lebar kartu tetap aman */
+    box-sizing: border-box; /* Mencegah padding merusak ukuran lebar */
+}
+
+.film-software-card:hover {
+    transform: translateX(5px);
+    border-color: #2E7D32;
+    background: #e8f5e9;
+}
+
+.film-software-card i {
+    font-size: 24px;
+    color: #2E7D32;
+    flex-shrink: 0;         /* Mencegah ikon mengecil atau gepeng */
+}
+
+.film-software-text {
+    flex: 1;
+}
+
+.film-software-text h4 {
+    font-size: 14px;
+    color: #0f172a;
+    font-weight: 600;
+    margin: 0 0 2px 0;      /* Mengatur ulang margin teks judul */
+}
+
+.film-software-text span {
+    font-size: 12px;
+    color: #64748b;
+    display: block;
+    line-height: 1.4;
+}
+
+@media (max-width: 992px) {
+    .film-layout-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    .film-sidebar-details {
+        position: static;
+    }
+    .film-main-title {
+        font-size: 28px;
+    }
+}
+
+/* ==========================================================
+      CINEMATIC FULL-WIDTH LAYOUT (SINOPSIS DI BAWAH VIDEO)
+========================================================== */
+
+.film-category-tag {
+    color: #2E7D32; 
+    font-weight: 600; 
+    text-transform: uppercase; 
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    display: inline-block;
+}
+
+.film-main-title {
+    font-size: 36px; 
+    color: #0f172a; 
+    font-weight: 700; 
+    margin-top: 5px;
+}
+
+.film-showcase-section {
+    padding: 40px 0 80px 0;
+    background: #f8fafc;
+}
+
+/* Container Utama Flow ke Bawah */
+.film-main-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Pemutar Video Lebar Penuh (Widescreen Box) */
+.film-video-box {
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+    border: 1px solid #e2e8f0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.film-video-aspect {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%; /* Rasio 16:9 Cinema */
+    height: 0;
+    overflow: hidden;
+    border-radius: 16px;
+    background: #0b0f19;
+    box-shadow: inset 0 0 40px rgba(0,0,0,0.6);
+}
+
+.film-video-aspect video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    object-fit: contain;
+}
+
+/* Grid Pembagi Informasi di Bawah Video */
+.film-content-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 30px;
+    align-items: stretch;
+}
+
+/* Penata Kotak Putih Informasi */
+.film-info-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+    border: 1px solid #e2e8f0;
+    box-sizing: border-box;
+}
+
+/* Jarak vertikal antar block di bagian detail kiri */
+.film-left-details {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.film-info-card h3 {
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #2E7D32;
+    margin-bottom: 12px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.film-info-card p {
+    font-size: 14px;
+    color: #475569;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* List Vertikal Kartu Software */
+.film-software-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.film-software-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 16px;
+    background: #f8fafc;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-sizing: border-box;
+}
+
+.film-software-card:hover {
+    transform: translateY(-2px);
+    border-color: #2E7D32;
+    background: #e8f5e9;
+    box-shadow: 0 4px 12px rgba(46, 125, 50, 0.08);
+}
+
+.film-software-card i {
+    font-size: 24px;
+    color: #2E7D32;
+    flex-shrink: 0;
+}
+
+.film-software-text h4 {
+    font-size: 14px;
+    color: #0f172a;
+    font-weight: 600;
+    margin: 0 0 2px 0;
+}
+
+.film-software-text span {
+    font-size: 12px;
+    color: #64748b;
+    display: block;
+    line-height: 1.4;
+}
+
+/* Kunci Tinggi Penuh Flex Box Sisi Kanan */
+.h-100 {
+    height: 100%;
+}
+
+/* Responsivitas Layar Seluler/HP */
+@media (max-width: 992px) {
+    .film-content-grid {
+        grid-template-columns: 1fr; /* Berubah jadi 1 baris lurus di HP */
+        gap: 25px;
+    }
+    .film-main-title {
+        font-size: 26px;
+    }
+    .film-video-box {
+        padding: 15px;
+    }
+}
+
+/* ==========================================================
+   GAME DETAIL PAGE STYLES (game.html)
+   Dipindahkan dari <style> inline di game.html.
+   Karena beberapa nama class sama dengan section di atas
+   (film-category-tag, film-main-title, film-showcase-section,
+   film-video-box, film-video-aspect, film-info-card,
+   film-software-group/card/text), aturan di bawah ini akan
+   MENIMPA (override) nilai sebelumnya, persis seperti perilaku
+   asli saat CSS ditulis inline di game.html.
+   Class yang benar-benar baru: .film-linear-content,
+   .gameplay-list, .btn-back.
+========================================================== */
+
+.film-category-tag {
+    color: #2E7D32; 
+    font-weight: 600; 
+    text-transform: uppercase; 
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    display: inline-block;
+}
+
+.film-main-title {
+    font-size: 36px; 
+    color: #0f172a; 
+    font-weight: 700; 
+    margin-top: 5px;
+}
+
+.film-showcase-section {
+    padding: 40px 0 80px 0;
+    background: #f8fafc;
+}
+
+.film-main-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Kotak Pembungkus Video Showcase */
+.film-video-box {
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+    border: 1px solid #e2e8f0;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.film-video-aspect {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%; /* Rasio 16:9 Widescreen */
+    height: 0;
+    overflow: hidden;
+    border-radius: 16px;
+    background: #0b0f19;
+    box-shadow: inset 0 0 40px rgba(0,0,0,0.6);
+}
+
+.film-video-aspect video,
+.film-video-aspect iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    object-fit: contain;
+}
+
+/* Layout Konten Mengalir Turun Ke Bawah */
+.film-linear-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 100%;
+}
+
+/* Desain Kartu Putih Informasi */
+.film-info-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+    border: 1px solid #e2e8f0;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.film-info-card h3 {
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #2E7D32;
+    margin-bottom: 15px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.film-info-card p {
+    font-size: 14px;
+    color: #475569;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* Gameplay Mission List */
+.gameplay-list {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.gameplay-list li {
+    font-size: 14px;
+    color: #475569;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    line-height: 1.6;
+}
+
+.gameplay-list li i {
+    color: #2E7D32;
+    margin-top: 3px;
+}
+
+/* Penata Jajaran Software List */
+.film-software-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 15px;
+    width: 100%;
+}
+
+.film-software-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 16px;
+    background: #f8fafc;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.film-software-card:hover {
+    transform: translateX(5px);
+    border-color: #2E7D32;
+    background: #e8f5e9;
+}
+
+.film-software-card i {
+    font-size: 24px;
+    color: #2E7D32;
+    flex-shrink: 0;
+}
+
+.film-software-text h4 {
+    font-size: 14px;
+    color: #0f172a;
+    font-weight: 600;
+    margin: 0 0 2px 0;
+}
+
+.film-software-text span {
+    font-size: 12px;
+    color: #64748b;
+    display: block;
+    line-height: 1.4;
+}
+
+/* Tombol Kembali */
+.btn-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #475569;
+    font-weight: 500;
+    font-size: 14px;
+    margin-bottom: 20px;
+    transition: color 0.2s ease;
+}
+
+.btn-back:hover {
+    color: #2E7D32;
+}
+
+@media (max-width: 768px) {
+    .film-main-title {
+        font-size: 26px;
+    }
+    .film-video-box {
+        padding: 15px;
+    }
+    .film-info-card {
+        padding: 20px;
+    }
+}
+
+/*FILM DETAIL PAGE STYLES (film.html)*/
+
+.film-layout-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+}
+
+.film-sidebar-details {
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+    border: none;
+    position: static;
+    top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 100%;
+}
+
+.film-info-block {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+    border: 1px solid #e2e8f0;
+    box-sizing: border-box;
+    width: 100%;
+    margin-bottom: 0; 
+}
+
+.film-info-block h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+    gap: 10px;
+}
+
+.film-info-block p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+    .film-info-block {
+        padding: 20px;
+    }
+}
